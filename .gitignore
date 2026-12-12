@@ -1,0 +1,14 @@
+# Local agent and skill installations
+.agents/
+.claude/
+skills-lock.json
+
+# Local-only documents and environment files
+.env
+.env.*
+resume*.pdf
+
+# Tooling artifacts
+node_modules/
+*.log
+.DS_Store
