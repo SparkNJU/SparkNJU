@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
-  <title id="title">Spark Zhang · Agent harnesses and memory</title>
-  <desc id="desc">Yaoyu Zhang, @SparkNJU. A central spark connects intent, tools and memory along overlapping orbits.</desc>
+  <title id="title">Spark Zhang · Agent systems and AI applications</title>
+  <desc id="desc">Yaoyu Zhang, @SparkNJU. A golden spark surrounded by intertwined orbits with symbols for intent, tools and memory.</desc>
   <defs>
     <linearGradient id="paper" x2="1" y2=".35">
       <stop stop-color="#faf6ff"/>
-      <stop offset="1" stop-color="#eee4fa"/>
+      <stop offset="1" stop-color="#e7d7fa"/>
     </linearGradient>
     <linearGradient id="sun" x1=".25" y1="0" x2=".65" y2="1">
       <stop stop-color="#fff19b"/>
@@ -14,19 +14,22 @@
     </linearGradient>
     <path id="spark" d="M0 -54 C6 -14 14 -6 54 0 C14 6 6 14 0 54 C-6 14 -14 6 -54 0 C-14 -6 -6 -14 0 -54Z"/>
     <g id="orbit" fill="none">
-      <ellipse rx="228" ry="83" stroke-width="1.6"/>
+      <ellipse rx="228" ry="83" stroke-width="2"/>
+      <ellipse rx="222" ry="88" transform="rotate(3)" opacity=".8"/>
       <ellipse rx="216" ry="93" transform="rotate(6)" opacity=".65"/>
+      <ellipse rx="210" ry="98" transform="rotate(9)" opacity=".5"/>
       <ellipse rx="204" ry="103" transform="rotate(12)" opacity=".35"/>
+      <ellipse rx="198" ry="108" transform="rotate(15)" opacity=".2"/>
     </g>
-    <circle id="node" r="9" fill="#703591"/>
+    <circle id="node" r="25" fill="#fffaff" stroke="#8952b3" stroke-width="2"/>
   </defs>
 
-  <rect width="1200" height="350" rx="18" fill="url(#paper)"/>
+  <rect width="1200" height="350" rx="26" fill="url(#paper)"/>
   <g id="identity" transform="translate(62 0)" font-family="Segoe UI, Arial, sans-serif">
-    <text y="60" fill="#722783" font-size="22" letter-spacing="1.2">Yaoyu Zhang  ·  @SparkNJU</text>
-    <text x="-4" y="166" fill="#391649" font-family="Georgia, Times New Roman, serif"
-          font-size="100" letter-spacing="-2">Spark Zhang</text>
-    <text y="228" fill="#522668" font-size="34">Agent harnesses &amp; memory</text>
+    <text y="66" fill="#722783" font-size="23" font-weight="600" letter-spacing="1.2">Yaoyu Zhang  ·  @SparkNJU</text>
+    <text x="-4" y="169" fill="#391649" font-family="Georgia, Times New Roman, serif"
+          font-size="92" font-weight="bold" letter-spacing="-2" word-spacing="5">Spark Zhang</text>
+    <text y="229" fill="#522668" font-size="34" font-weight="600">Agent systems &amp; AI applications</text>
     <path d="M0 261H544" stroke="#cfb6df" stroke-width="1.5"/>
     <text y="305" fill="#69457b" font-size="24">NJU  →  Tsinghua SIGS · Incoming 2027</text>
   </g>
@@ -35,13 +38,26 @@
     <circle r="151" fill="none" stroke="#aa80ce" stroke-dasharray="2 8" stroke-width="2"/>
     <use xlink:href="#orbit" transform="rotate(-35)" stroke="#782c98"/>
     <use xlink:href="#orbit" transform="scale(1 -1) rotate(-35)" stroke="#5461bf"/>
-    <use xlink:href="#spark" transform="scale(1.12)" fill="url(#sun)" stroke="#b96c1c" stroke-width="1.5" stroke-linejoin="round"/>
+    <use xlink:href="#spark" transform="scale(1.12)" fill="url(#sun)" stroke="#ac5a15" stroke-width="1.8" stroke-linejoin="round"/>
     <use xlink:href="#spark" transform="translate(36 -36) scale(.25)" fill="#8551cb"/>
-    <g stroke="#faf6ff" stroke-width="3">
-      <use xlink:href="#node" x="-187" y="-131"/>
-      <use xlink:href="#node" x="187" y="-131"/>
-      <use xlink:href="#node" x="116" y="147"/>
+    <g fill="none" stroke="#660874" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <g id="intent" transform="translate(-174 -118)">
+        <use xlink:href="#node"/>
+        <circle r="11"/><circle r="4" fill="#660874"/>
+      </g>
+      <g id="tools" transform="translate(182 -112)">
+        <use xlink:href="#node"/>
+        <path d="M-7 -6l-6 6 6 6M7 -6l6 6 -6 6M3 -10l-6 20"/>
+      </g>
+      <g id="memory" transform="translate(118 135)">
+        <use xlink:href="#node"/>
+        <path d="M0 -12l13 7 -13 7 -13 -7Z M-12 1l12 7 12 -7M-12 7l12 7 12 -7"/>
+      </g>
+    </g>
+    <g fill="#722783" stroke="#f4eaff" stroke-width="3">
       <circle cx="-149" cy="136" r="8" fill="#ffaf24"/>
+      <circle cx="191" cy="61" r="7" fill="#ffb52b"/>
+      <circle cx="-76" cy="-65" r="6"/>
     </g>
   </g>
 </svg>

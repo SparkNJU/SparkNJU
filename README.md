@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Spark Zhang: NJU software engineering undergraduate, incoming Tsinghua SIGS master's student, focused on agent harnesses and memory">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Spark Zhang: NJU software engineering undergraduate, incoming Tsinghua SIGS master's student, focused on agent systems and AI applications">
 </p>
 
 ## Hi, I'm Spark 👋
@@ -43,7 +43,8 @@ An AI-assisted electronic design automation platform developed during a research
 
 ## Education
 
-- **Nanjing University** — B.Eng. in Software Engineering, 2023–Present · **Rank 1/226**.
+- **Nanjing University** — B.Eng. in Software Engineering, 2023–Present.<br>
+  **Ranked 1st of 226 in my major** for graduate admission by recommendation.
 - **Tsinghua University, Shenzhen International Graduate School** — Incoming master's student in Electronic Information, expected September 2027.
 
 ## Selected Honors
