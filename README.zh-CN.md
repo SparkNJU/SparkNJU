@@ -1,11 +1,13 @@
-<p align="right">
-  <a href="https://github.com/SparkNJU/SparkNJU/blob/main/README.md">
-    <img src="https://img.shields.io/badge/README-English-660874?style=flat-square&labelColor=660874&color=E7D7FA" alt="Read this profile in English">
-  </a>
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Spark Zhang：南京大学软件工程本科生，已推免至清华大学深圳国际研究生院，关注 Agent 系统与 AI 应用">
 </p>
 
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Spark Zhang：南京大学软件工程本科生，已推免至清华大学深圳国际研究生院，关注 Agent 系统与 AI 应用">
+  <a href="https://sparknju.github.io/"><img src="./assets/readme/buttons/website-zh.svg" height="28" alt="访问我的个人主页"></a>
+  &nbsp;
+  <a href="https://github.com/SparkNJU"><img src="./assets/readme/buttons/github.svg" height="28" alt="张耀宇的 GitHub 主页"></a>
+  &nbsp;
+  <a href="https://github.com/SparkNJU/SparkNJU/blob/main/README.md"><img src="./assets/readme/buttons/lang-en.svg" height="28" alt="Read this profile in English"></a>
 </p>
 
 ## 你好，我是 Spark 👋

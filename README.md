@@ -1,11 +1,13 @@
-<p align="right">
-  <a href="https://github.com/SparkNJU/SparkNJU/blob/main/README.zh-CN.md">
-    <img src="https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-660874?style=flat-square&labelColor=660874&color=E7D7FA" alt="Read this profile in Simplified Chinese">
-  </a>
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Spark Zhang: NJU software engineering undergraduate, incoming Tsinghua SIGS master's student, focused on agent systems and AI applications">
 </p>
 
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Spark Zhang: NJU software engineering undergraduate, incoming Tsinghua SIGS master's student, focused on agent systems and AI applications">
+  <a href="https://sparknju.github.io/"><img src="./assets/readme/buttons/website.svg" height="28" alt="Visit sparknju.github.io"></a>
+  &nbsp;
+  <a href="https://github.com/SparkNJU"><img src="./assets/readme/buttons/github.svg" height="28" alt="Spark Zhang on GitHub"></a>
+  &nbsp;
+  <a href="https://github.com/SparkNJU/SparkNJU/blob/main/README.zh-CN.md"><img src="./assets/readme/buttons/lang-zh.svg" height="28" alt="Read this profile in Simplified Chinese"></a>
 </p>
 
 ## Hi, I'm Spark 👋
