@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
   <title id="title">Spark Zhang · Agent systems and AI applications</title>
-  <desc id="desc">Yaoyu Zhang, @SparkNJU. A golden spark surrounded by intertwined orbits with symbols for intent, tools and memory.</desc>
+  <desc id="desc">Yaoyu Zhang, @SparkNJU. A golden spark surrounded by intertwined orbits with symbols for intent, tools, memory and the agent harness (a framed robot).</desc>
   <defs>
     <linearGradient id="paper" x2="1" y2=".35">
       <stop stop-color="#faf6ff"/>
@@ -21,7 +21,7 @@
       <ellipse rx="204" ry="103" transform="rotate(12)" opacity=".35"/>
       <ellipse rx="198" ry="108" transform="rotate(15)" opacity=".2"/>
     </g>
-    <circle id="node" r="25" fill="#fffaff" stroke="#8952b3" stroke-width="2"/>
+    <circle id="node" r="25" fill="#f1e4fd" stroke="#995abb" stroke-width="1.6"/>
   </defs>
 
   <rect width="1200" height="350" rx="26" fill="url(#paper)"/>
@@ -40,22 +40,29 @@
     <use xlink:href="#orbit" transform="scale(1 -1) rotate(-35)" stroke="#5461bf"/>
     <use xlink:href="#spark" transform="scale(1.12)" fill="url(#sun)" stroke="#ac5a15" stroke-width="1.8" stroke-linejoin="round"/>
     <use xlink:href="#spark" transform="translate(36 -36) scale(.25)" fill="#8551cb"/>
-    <g fill="none" stroke="#660874" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none" stroke="#59206e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
       <g id="intent" transform="translate(-174 -118)">
         <use xlink:href="#node"/>
-        <circle r="11"/><circle r="4" fill="#660874"/>
+        <circle r="13"/><circle r="4" fill="#660874"/>
       </g>
-      <g id="tools" transform="translate(182 -112)">
+      <g id="tools" transform="translate(174 -118)">
         <use xlink:href="#node"/>
-        <path d="M-7 -6l-6 6 6 6M7 -6l6 6 -6 6M3 -10l-6 20"/>
+        <path transform="scale(1.16)" d="M-7 -6l-6 6 6 6M7 -6l6 6 -6 6M3 -10l-6 20"/>
       </g>
-      <g id="memory" transform="translate(118 135)">
+      <g id="harness" transform="translate(-174 118)">
+        <title>Agent harness</title>
         <use xlink:href="#node"/>
-        <path d="M0 -12l13 7 -13 7 -13 -7Z M-12 1l12 7 12 -7M-12 7l12 7 12 -7"/>
+        <path d="M-14 -5h-3v13h3M14 -5h3v13h-3" stroke-width="2.6"/>
+        <rect x="-11" y="-7" width="22" height="18" rx="5"/>
+        <path d="M0 -8v-5M-4 0v3M4 0v3"/>
+        <circle cy="-14" r="3" fill="#ffbd32" stroke-width="1.8"/>
+      </g>
+      <g id="memory" transform="translate(174 118)">
+        <use xlink:href="#node"/>
+        <path transform="scale(1.14)" d="M0 -12l13 7 -13 7 -13 -7Z M-12 1l12 7 12 -7M-12 7l12 7 12 -7"/>
       </g>
     </g>
     <g fill="#722783" stroke="#f4eaff" stroke-width="3">
-      <circle cx="-149" cy="136" r="8" fill="#ffaf24"/>
       <circle cx="191" cy="61" r="7" fill="#ffb52b"/>
       <circle cx="-76" cy="-65" r="6"/>
     </g>
