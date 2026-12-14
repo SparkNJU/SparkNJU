@@ -1,26 +1,26 @@
 <p align="right">
   <a href="https://github.com/SparkNJU/SparkNJU/blob/main/README.zh-CN.md">
-    <img src="https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-0B0F14?style=flat-square&labelColor=0B0F14&color=FFB65C" alt="Read this profile in Simplified Chinese">
+    <img src="https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-660874?style=flat-square&labelColor=660874&color=E7D7FA" alt="Read this profile in Simplified Chinese">
   </a>
 </p>
 
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Spark Zhang: NJU software engineering undergraduate, incoming Tsinghua SIGS master's student, focused on agent systems and AI-powered applications">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Spark Zhang: NJU software engineering undergraduate, incoming Tsinghua SIGS master's student, focused on agent harnesses and memory">
 </p>
 
 ## Hi, I'm Spark 👋
 
-I'm a Software Engineering undergraduate at **Nanjing University**, and an **incoming master's student at Tsinghua University SIGS** in Electronic Information, expected to enroll in September 2027. I enjoy building **agent systems and AI-powered applications**—especially the engineering that makes them extensible, reliable, and useful.
+I'm a Software Engineering undergraduate at **Nanjing University** and an incoming master's student in Electronic Information at **Tsinghua University SIGS**, starting in September 2027. At **Orvix**, I develop AI agents for IC design automation.
 
-- 🔭 **Recent focus:** LLM agents, multi-agent orchestration, extensible tools and skills, and long-term memory.
-- 🧪 **Research:** process-aware evaluation for knowledge-intensive, long-context reasoning.
-- 🤝 **Open to:** research, open-source, and technical collaboration.
+- **Research interests** · Agent harnesses, domain-specific agents, and agent memory.
+- **Research question** · How can agents select tools, manage context over long tasks, and reuse what they learn across tasks?
+- **Open to** · research, open-source, and technical collaboration.
 
 ## Selected Work
 
 ### Orvix · Private project
 
-Recent work and interests include LLM-agent systems for **IC design automation**, including Orvix, a private project spanning multi-agent orchestration, extensible tools and skills, long-term memory, and CLI/web/IDE workflows.
+Orvix is a multi-agent system for **IC design automation**. Engineers can invoke design tools from the command line, web interface, or IDE and extend workflows with plugins and skills.
 
 ### [SparkCode](https://github.com/SparkNJU/SparkCode) · TypeScript / Node.js
 
@@ -32,27 +32,60 @@ An AI-assisted electronic design automation platform developed during a research
 
 ## Experience & Research
 
+- **Orvix** (a startup founded at Tsinghua University) — Agent Algorithm Engineer, Sep 2026–Present.<br>
+  I design algorithms for the Orvix agent harness and develop the frontend and backend, including the plugin system, agent memory, and context management. I also provide on-site technical support and handle project delivery for customers.
+
 - **ByteDance · Douyin Infrastructure** — Agent Development Intern, Feb–Apr 2026.<br>
   Worked on an LLM-agent workflow for code-change automation, automated evaluation, and CI-based regression testing.
 
 - **NJU-LINK** — Undergraduate Research, Feb–May 2026.<br>
   Studied process-aware evaluation of long-context professional reasoning and agent-enhanced baselines.
 
-## Education & Selected Honors
+## Education
 
 - **Nanjing University** — B.Eng. in Software Engineering, 2023–Present · **Rank 1/226**.
-- **Tsinghua University, Shenzhen International Graduate School** — Incoming master's student in Electronic Information (Low-Altitude Intelligent Information Technology), expected September 2027.
-- **National Scholarship** (2024) · **[Citi Cup](https://github.com/SparkNJU/RiskHunter) National Third Prize** (2025).
+- **Tsinghua University, Shenzhen International Graduate School** — Incoming master's student in Electronic Information, expected September 2027.
+
+## Selected Honors
+
+- **2026** · MCM/ICM — Meritorious Winner (M Award), completed independently.
+- **2025** · [Citi Cup](https://github.com/SparkNJU/RiskHunter) — National Third Prize, technical lead.
+- **2024** · National Scholarship.
 
 ## Tools & Technologies
 
-`Python` `TypeScript` `Java` `Node.js` `Vue` `React` `Spring Boot` `Git`
+**Agent engineering**
+
+<p>
+  <img src="./assets/readme/badges/multi-agent.svg" alt="Multi-agent">
+  <img src="./assets/readme/badges/tool-calling.svg" alt="Tool calling">
+  <img src="./assets/readme/badges/agent-skills.svg" alt="Agent skills">
+  <img src="./assets/readme/badges/long-term-memory.svg" alt="Long-term memory">
+</p>
+
+**Languages**
+
+<p>
+  <img src="./assets/readme/badges/python.svg" alt="Python">
+  <img src="./assets/readme/badges/typescript.svg" alt="TypeScript">
+  <img src="./assets/readme/badges/java.svg" alt="Java">
+</p>
+
+**Frameworks & runtimes**
+
+<p>
+  <img src="./assets/readme/badges/vuejs.svg" alt="Vue.js">
+  <img src="./assets/readme/badges/react.svg" alt="React">
+  <img src="./assets/readme/badges/nodejs.svg" alt="Node.js">
+  <img src="./assets/readme/badges/spring-boot.svg" alt="Spring Boot">
+</p>
 
 ## Public GitHub Activity
 
 <p align="center">
   <a href="https://github.com/SparkNJU">
-    <img width="480" src="https://github-readme-stats.vercel.app/api?username=SparkNJU&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B0F14&amp;title_color=FFB65C&amp;text_color=F4F1E8&amp;icon_color=8FA8C8&amp;disable_animations=true" alt="Spark Zhang's public GitHub statistics">
+    <img width="360" src="https://github-readme-stats.vercel.app/api?username=SparkNJU&amp;hide_border=true&amp;bg_color=F4EDFA&amp;title_color=660874&amp;text_color=402C52&amp;icon_color=8546AB&amp;disable_animations=true&amp;border_radius=14&amp;show_icons=true&amp;hide_rank=true&amp;card_width=360&amp;custom_title=GitHub%20Stats&amp;line_height=20" alt="Spark Zhang's public GitHub statistics">
+    <img width="360" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SparkNJU&amp;hide_border=true&amp;bg_color=F4EDFA&amp;title_color=660874&amp;text_color=402C52&amp;icon_color=8546AB&amp;disable_animations=true&amp;border_radius=14&amp;layout=compact&amp;card_width=360&amp;langs_count=6" alt="Most used languages in public repositories">
   </a>
 </p>
 

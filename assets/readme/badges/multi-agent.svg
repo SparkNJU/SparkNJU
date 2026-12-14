@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="28" viewBox="0 0 135 28" role="img">
+  <title>Multi-agent</title>
+  <rect width="135" height="28" rx="4" fill="#652778"/>
+  <g transform="translate(9 6) scale(.66667)" fill="#fff" fill-rule="evenodd"><g fill="none" stroke="white" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M10 6L5 15M14 6l5 9M8 18h8"/><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/></g></g>
+  <text x="79.5" y="18" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-weight="bold" font-size="11" letter-spacing=".6" fill="#fff">MULTI-AGENT</text>
+</svg>
